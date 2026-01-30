@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AeroGuard-V: Eco-Fog Clearer & Plant Shield",
+  "description": "A sophisticated monitoring and control system for a multi-purpose device that clears road fog, filters pollution, and protects crops using ESP32 logic, HEPA filtration, and smart thermal management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
